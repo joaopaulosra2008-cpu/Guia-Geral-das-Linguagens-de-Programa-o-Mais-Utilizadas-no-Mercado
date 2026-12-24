@@ -8,8 +8,8 @@ Este projeto feito com o Gemini Notebook ele contém fontes de vídeos e de site
 - Gemini Notebook
 
 ## Como usar
-- Inserir fontes(ex.: URLs de sites, Links de vídeos, Documentos de vários formatos, Imagens e etc), com intuito de alimentar o projeto.
-- Pergunta-lo referente ao projeto.
+- Acessar o link do Gemini Notebook
+- Fazer perguntas, Criar Mapas Mentais, Criar Apresentação de Slides, referente as informações já inseriadas
 
 ## Link do Gemini Notebook
 - https://notebook.google.com/notebook/d8a73177-359b-4949-80c5-12be9717c8f3/preview
